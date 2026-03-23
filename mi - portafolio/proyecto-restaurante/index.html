@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Cut | Barbería Premium</title>
+    <style>
+        body {
+            background-color: #000; /* Negro */
+            color: #d4af37; /* Dorado */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+        header {
+            padding: 50px;
+            border-bottom: 2px solid #d4af37;
+        }
+        h1 { font-size: 3rem; text-transform: uppercase; letter-spacing: 5px; }
+        .servicios {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 50px;
+            flex-wrap: wrap;
+        }
+        .card {
+            border: 1px solid #d4af37;
+            padding: 20px;
+            width: 250px;
+            transition: 0.3s;
+        }
+        .card:hover {
+            background-color: #d4af37;
+            color: #000;
+            cursor: pointer;
+        }
+        .cta-button {
+            background-color: #d4af37;
+            color: #000;
+            padding: 15px 30px;
+            border: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 30px;
+            cursor: pointer;
+        }
+        footer { padding: 30px; font-size: 0.8rem; opacity: 0.7; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Golden Cut</h1>
+        <p>Estilo Clásico. Acabado de Oro.</p>
+    </header>
+
+    <section class="servicios">
+        <div class="card">
+            <h3>Corte de Autor</h3>
+            <p>Diseño personalizado según tu tipo de rostro.</p>
+        </div>
+        <div class="card">
+            <h3>Barba Ritual</h3>
+            <p>Toallas calientes y afeitado tradicional con navaja.</p>
+        </div>
+        <div class="card">
+            <h3>Combo Black</h3>
+            <p>Corte + Barba + Mascarilla exfoliante.</p>
+        </div>
+    </section>
+
+    <button class="cta-button">Reserva tu cita ahora</button>
+
+    <footer>
+        <p>&copy; 2026 Golden Cut Barbería - Quito, Ecuador</p>
+    </footer>
+
+</body>
+</html>
